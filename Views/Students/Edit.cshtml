@@ -1,0 +1,18 @@
+@model StudentRegistrationApp.Models.Student
+
+@{
+    ViewData["Title"] = "Edit Student";
+}
+
+<h1>Edit Student</h1>
+
+<form class="student-form" asp-action="Edit" method="post">
+    <input asp-for="StudentId" type="hidden" />
+    <partial name="_StudentFormFields" model="Model" />
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Create" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

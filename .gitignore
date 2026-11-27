@@ -1,0 +1,27 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+[Aa]rtifacts/
+
+# IDE and user-specific files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test output
+[Tt]est[Rr]esults/
+
+# Local environment and secret files
+.env
+.env.*
+*.secrets.json
+secrets.json
+
+# Operating-system files
+.DS_Store
+Thumbs.db

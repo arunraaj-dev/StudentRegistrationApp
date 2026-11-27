@@ -1,0 +1,58 @@
+@model StudentRegistrationApp.Models.Student
+
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+<div class="mb-3">
+    <label asp-for="Name" class="form-label"></label>
+    <input asp-for="Name" class="form-control" />
+    <span asp-validation-for="Name" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Mobile" class="form-label"></label>
+    <input asp-for="Mobile" type="tel" inputmode="numeric" maxlength="10" class="form-control mobile-number" />
+    <span asp-validation-for="Mobile" class="text-danger"></span>
+</div>
+
+<fieldset class="mb-3">
+    <legend class="col-form-label">Gender</legend>
+    <label class="me-3"><input asp-for="Gender" type="radio" value="Male" /> Male</label>
+    <label><input asp-for="Gender" type="radio" value="Female" /> Female</label>
+    <div><span asp-validation-for="Gender" class="text-danger"></span></div>
+</fieldset>
+
+<div class="mb-3">
+    <label asp-for="Email" class="form-label"></label>
+    <input asp-for="Email" type="email" class="form-control" />
+    <span asp-validation-for="Email" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="Address" class="form-label"></label>
+    <textarea asp-for="Address" class="form-control"></textarea>
+    <span asp-validation-for="Address" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="DateOfBirth" class="form-label"></label>
+    <input asp-for="DateOfBirth" type="date" class="form-control" />
+    <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="ClassName" class="form-label"></label>
+    <input asp-for="ClassName" class="form-control" />
+    <span asp-validation-for="ClassName" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="FatherName" class="form-label"></label>
+    <input asp-for="FatherName" class="form-control" />
+    <span asp-validation-for="FatherName" class="text-danger"></span>
+</div>
+
+<div class="mb-3">
+    <label asp-for="MotherName" class="form-label"></label>
+    <input asp-for="MotherName" class="form-control" />
+    <span asp-validation-for="MotherName" class="text-danger"></span>
+</div>
